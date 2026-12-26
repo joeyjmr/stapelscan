@@ -7,12 +7,16 @@
 
 *Die Briefe im Bild sind erfunden.*
 
+## Warum es die App gibt
+Die Scan-Software, die bei meinem Gerät dabei war, konnte nicht, was ich brauche. Sie war mir zu umständlich, und am Ende hat sie mich einfach nur noch genervt. Ich wollte einen Stapel Post einlegen, einmal klicken und fertige, benannte PDFs bekommen. Also ist Stapelscan entstanden.
+
 ## Was die App macht
 - **Scannt den ganzen Stapel**, beidseitig, wenn dein Scanner das kann. Ohne Einzug geht es Seite für Seite vom Flachbett.
 - **Teilt ihn in einzelne Dokumente auf** und sortiert leere Seiten aus. Ist sie sich nicht sicher, steht „Prüfen“ dabei.
 - **Liest den Text** und schlägt Titel, Absender, Datum und Schlagworte vor. Im fertigen PDF kannst du suchen.
 - **Gibt die PDFs weiter**: in einen Ordner, an eine Mail oder an dein [Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx), samt Schlagworten.
 - **Nimmt auch alte Scans**: PDFs und Bilder ins Fenster ziehen.
+- **Faxt über deine FRITZ!Box**, wenn du willst: Dafür gibt es die kostenlose Zusatz-App [Stapelfax](https://github.com/joeyjmr/stapelfax).
 
 ## Das brauchst du
 - einen Mac mit macOS 14 oder neuer, Apple-Chip oder Intel
@@ -47,4 +51,4 @@ Stapelscan is a free macOS app that scans a stack of paper, splits it into separ
 ---
 [Website](https://rasbach-design.com/stapelscan/) · [Impressum](https://rasbach-design.com/impressum.html) · [Datenschutz](https://rasbach-design.com/datenschutz.html) · apps@rasbach-design.com
 
-Stapelscan ist ein unabhängiges Programm. Canon und MAXIFY sind Marken von Canon, Mac, macOS, AirScan und Apple Intelligence sind Marken von Apple, ScanSnap ist eine Marke von PFU, Brother eine Marke von Brother, Dell eine Marke von Dell. Paperless-ngx ist ein eigenständiges Open-Source-Projekt. Die Namen stehen hier nur, um zu sagen, womit Stapelscan zusammenarbeitet.
+Stapelscan ist ein unabhängiges Programm. Canon und MAXIFY sind Marken von Canon, Mac, macOS, AirScan und Apple Intelligence sind Marken von Apple, ScanSnap ist eine Marke von PFU, Brother eine Marke von Brother, Dell eine Marke von Dell, FRITZ!Box eine Marke von FRITZ!. Paperless-ngx ist ein eigenständiges Open-Source-Projekt. Die Namen stehen hier nur, um zu sagen, womit Stapelscan zusammenarbeitet.
