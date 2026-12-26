@@ -1,0 +1,53 @@
+name: Fehler melden
+description: Etwas in Stapelscan klappt nicht. (Bug report, English is fine.)
+title: "Fehler: "
+labels: ["Fehler"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Alles, was du hier schreibst oder anhängst, ist öffentlich.** Bitte keine gescannten Dokumente, Seriennummern oder Zugangsdaten. Achte auch bei Bildern vom Fenster darauf, dass keine echten Briefe zu sehen sind.
+  - type: textarea
+    id: was
+    attributes:
+      label: Was ist passiert?
+      description: Was hast du gemacht, was hast du erwartet, und was kam stattdessen? Eine Fehlermeldung bitte möglichst wörtlich.
+    validations:
+      required: true
+  - type: dropdown
+    id: bereich
+    attributes:
+      label: Worum geht es?
+      options:
+        - Scannen
+        - Text erkennen, aufteilen oder benennen
+        - Paperless-ngx
+        - Ordner oder Mail
+        - Etwas anderes
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version von Stapelscan und macOS
+      description: "Stapelscan: im Menü „Stapelscan“ unter „Über Stapelscan“. macOS: im Apfel-Menü unter „Über diesen Mac“."
+      placeholder: "zum Beispiel: Stapelscan 4.1, macOS 26.2"
+    validations:
+      required: true
+  - type: input
+    id: scanner
+    attributes:
+      label: Scanner und Anschluss
+      placeholder: "zum Beispiel: ScanSnap iX1500 per USB"
+  - type: input
+    id: paperless
+    attributes:
+      label: Version von Paperless-ngx
+      description: Nur, wenn es darum geht.
+  - type: checkboxes
+    id: bericht
+    attributes:
+      label: Scanner-Diagnose
+      description: "Nur bei Problemen mit dem Scanner: In Stapelscan unter Einstellungen → „Allgemein“ die Scanner-Diagnose öffnen, „Bericht erstellen“ und dann „Mail vorbereiten …“ klicken. Nenne in der Mail diesen Eintrag. Den Bericht bitte nicht hier anhängen: Darin stehen Namen und Adressen der Geräte in deinem Netzwerk."
+      options:
+        - label: Ich habe den Bericht per Mail geschickt (freiwillig)
