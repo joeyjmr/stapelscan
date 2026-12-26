@@ -19,6 +19,7 @@ body:
     attributes:
       label: Worum geht es?
       options:
+        - Bitte auswählen
         - Scannen
         - Text erkennen, aufteilen oder benennen
         - Paperless-ngx

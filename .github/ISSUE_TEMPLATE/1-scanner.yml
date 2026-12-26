@@ -34,6 +34,7 @@ body:
     attributes:
       label: Was macht Stapelscan mit ihm?
       options:
+        - Bitte auswählen
         - Er wird nicht gefunden
         - Er wird gefunden, scannt aber nicht richtig
         - Er läuft, bitte in die Liste aufnehmen
@@ -46,6 +47,7 @@ body:
       label: Würdest du testen?
       description: Ich habe die meisten Geräte nicht hier. Ohne jemanden, der am echten Scanner probiert, baue ich ihn in der Regel nicht ein.
       options:
+        - Bitte auswählen
         - Ja, ich probiere eine Testversion aus
         - Nein, gerade nicht
     validations:
