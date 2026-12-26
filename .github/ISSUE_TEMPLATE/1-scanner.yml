@@ -1,0 +1,70 @@
+name: Scanner wünschen
+description: Dein Scanner wird nicht gefunden oder fehlt in der Liste. (Scanner request, English is fine.)
+title: "Scanner: "
+labels: ["Scanner"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke für deinen Wunsch! Schau bitte zuerst in die Scannerliste und probiere aus, ob die App dein Gerät schon von selbst findet.
+
+        **Alles, was du hier schreibst oder anhängst, ist öffentlich.** Bitte keine gescannten Dokumente, Seriennummern oder Zugangsdaten.
+  - type: input
+    id: modell
+    attributes:
+      label: Hersteller und genaues Modell
+      description: Steht meist auf dem Typenschild oder in der Anleitung.
+      placeholder: "zum Beispiel: Canon MAXIFY MB5450"
+    validations:
+      required: true
+  - type: dropdown
+    id: anschluss
+    attributes:
+      label: Wie ist er angeschlossen?
+      multiple: true
+      options:
+        - USB
+        - WLAN
+        - Netzwerkkabel
+        - Weiß ich nicht
+    validations:
+      required: true
+  - type: dropdown
+    id: gefunden
+    attributes:
+      label: Was macht Stapelscan mit ihm?
+      options:
+        - Er wird nicht gefunden
+        - Er wird gefunden, scannt aber nicht richtig
+        - Er läuft, bitte in die Liste aufnehmen
+        - Noch nicht ausprobiert
+    validations:
+      required: true
+  - type: dropdown
+    id: testen
+    attributes:
+      label: Würdest du testen?
+      description: Ich habe die meisten Geräte nicht hier. Ohne jemanden, der am echten Scanner probiert, baue ich ihn in der Regel nicht ein.
+      options:
+        - Ja, ich probiere eine Testversion aus
+        - Nein, gerade nicht
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version von Stapelscan und macOS
+      description: "Stapelscan: im Menü „Stapelscan“ unter „Über Stapelscan“. macOS: im Apfel-Menü unter „Über diesen Mac“."
+      placeholder: "zum Beispiel: Stapelscan 4.1, macOS 26.2"
+  - type: textarea
+    id: mehr
+    attributes:
+      label: Was sollte ich noch wissen?
+      description: "Zum Beispiel, mit welchem Programm er bisher scannt."
+  - type: checkboxes
+    id: bericht
+    attributes:
+      label: Scanner-Diagnose
+      description: "In Stapelscan unter Einstellungen → „Allgemein“ die Scanner-Diagnose öffnen, „Bericht erstellen“ und dann „Mail vorbereiten …“ klicken. Nenne in der Mail diesen Eintrag. Den Bericht bitte nicht hier anhängen: Darin stehen Namen und Adressen der Geräte in deinem Netzwerk."
+      options:
+        - label: Ich habe den Bericht per Mail geschickt (freiwillig, hilft sehr)
