@@ -31,6 +31,8 @@ Oberfläche und Hilfe sind auf Deutsch. Gelesen werden deutsche und englische Te
 
 Die App ist mit einem Apple-Zertifikat signiert und von Apple auf Schadsoftware geprüft (notarisiert).
 
+Stapelscan ist kostenlos. Wenn dir die App gefällt, freue ich mich über einen Stern ⭐ oben auf dieser Seite.
+
 ## Dein Scanner fehlt?
 [Wünsch ihn dir](../../issues/new/choose). Neue Scanner baue ich ein, wenn es technisch geht und jemand am echten Gerät testet, denn ich habe die meisten Geräte nicht hier. Stapelscan ist ein Hobbyprojekt, feste Termine gibt es nicht.
 
